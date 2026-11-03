@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test:*)",
+      "Bash(cat:*)",
+      "Bash(claude mcp list:*)",
+      "Bash(python:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nSCHD/QQQ 포트폴리오 분석 스크립트 추가 및 결과 리포트 생성\n\n- QQQ와 SCHD ETF 최적 혼합 비율 분석 스크립트 작성\n- 배당 재투자 반영한 누적 수익률 계산 (Adj Close 사용)\n- 9가지 혼합 비율(1:9 ~ 9:1) 포트폴리오 성과 비교\n- 연율화 수익률 및 변동성 지표 계산\n- 고해상도 분석 결과 그래프 3종 자동 저장 (reports 폴더)\n- 효율적 투자선 분석 문서 및 이미지 추가 (docs 폴더)\n- 프로젝트 가이드라인 문서 추가 (CLAUDE.md)\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git commit --amend -m \"$(cat <<''EOF''\nSCHD/QQQ 포트폴리오 분석 스크립트 추가 및 결과 리포트 생성\n\n- QQQ와 SCHD ETF 최적 혼합 비율 분석 스크립트 작성\n- 배당 재투자 반영한 누적 수익률 계산 (Adj Close 사용)\n- 9가지 혼합 비율(1:9 ~ 9:1) 포트폴리오 성과 비교\n- 연율화 수익률 및 변동성 지표 계산\n- 고해상도 분석 결과 그래프 3종 자동 저장 (reports 폴더)\n- 효율적 투자선 분석 문서 및 이미지 추가 (docs 폴더)\n- 프로젝트 가이드라인 문서 추가 (CLAUDE.md)\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git commit:*)",
+      "Bash(git push)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

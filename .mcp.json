@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "superclaude": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "gemini-superclaude-mcp-server"],
+      "env": {}
+    },
+    "postgres": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://postgres:doolman@localhost:5432/investment_analyst_db"
+      ]
+    }
+
+    
+    
+    
+  }
+}
